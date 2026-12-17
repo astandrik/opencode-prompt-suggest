@@ -1,0 +1,16 @@
+{
+  "name": "opencode-prompt-suggest",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Inline next-prompt suggestions for OpenCode Desktop, with an editable draft and a bounded conversation history.",
+  "repository": "github:astandrik/opencode-prompt-suggest",
+  "license": "MIT",
+  "type": "commonjs",
+  "files": ["gui"],
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs"
+  }
+}
